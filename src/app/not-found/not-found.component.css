@@ -1,0 +1,24 @@
+.not-found {
+    text-align: center;
+    padding: 50px;
+  }
+  
+  .not-found h1 {
+    font-size: 5em;
+    color: #dc3545;
+  }
+  
+  .not-found p {
+    font-size: 1.5em;
+  }
+  
+  .not-found a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .not-found a:hover {
+    text-decoration: underline;
+  }
+  

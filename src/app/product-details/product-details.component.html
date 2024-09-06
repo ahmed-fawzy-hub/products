@@ -1,0 +1,16 @@
+<div class="product-details" *ngIf="productDetails">
+    <img [src]="productDetails.imageUrl" alt="{{ productDetails.name }}" class="product-image">
+    <h1>{{ productDetails.name }}</h1>
+    <p><strong>Category:</strong> {{ productDetails.category }}</p>
+    <p><strong>Brand:</strong> {{ productDetails.brand }}</p>
+    <p><strong>Price:</strong> {{ productDetails.price | currency:'EGP' }}</p>
+    <p><strong>Rating:</strong>
+      <ng-container *ngFor="let rate of productDetails.rating">
+        <span [ngClass]="{'star-filled': rate <= productDetails.rating, 'star-empty': rate > productDetails.rating}">&#9733;</span>
+      </ng-container>
+    </p>
+    <p><strong>Description:</strong> {{ productDetails.description }}</p>
+    <p><strong>Stock:</strong> {{ productDetails.stock }} items</p>
+    <button (click)="addToCart()">Add to Cart</button>
+  </div>
+  
