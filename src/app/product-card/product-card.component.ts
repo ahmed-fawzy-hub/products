@@ -3,7 +3,7 @@ import { Product } from '../models/product.model';
 import { Router, RouterLink } from '@angular/router';
 import { NgClass, NgFor } from '@angular/common';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import { faSolidStar } from '@fortawesome/free-solid-svg-icons';
+import { faStar as faSolidStarfaSolidStar } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
   selector: 'app-product-card',
